@@ -1,0 +1,7 @@
+# Ignore local terraform data
+**/.terraform/*
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
